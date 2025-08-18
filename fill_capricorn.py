@@ -35,18 +35,18 @@ from webdriver_manager.chrome import ChromeDriverManager
 # ---------- ค่าคงที่และการตั้งค่า (กรุณาตรวจสอบและแก้ไขให้ถูกต้อง) ----------
 
 # URL สำหรับล็อกอินและหน้า Dashboard
-LOGIN_URL = "https://apps.mysticoracle.app/login"
-BASE_EDIT_URL = "https://apps.mysticoracle.app/compatibility/edit" # ไม่ต้องใส่ /id ต่อท้าย
+LOGIN_URL = "https://********.app/login"
+BASE_EDIT_URL = "https://***********.app/compatibility/edit" # ไม่ต้องใส่ /id ต่อท้าย
 SUCCESS_REDIRECT_URL_PART = "/compatibility" # ส่วนของ URL ที่จะเจอหลังกดบันทึกสำเร็จ
 
 # ข้อมูลล็อกอิน
-USERNAME = "admin"
-PASSWORD = "admin123"
+USERNAME = "****"
+PASSWORD = "*****"
 
 # ที่อยู่ของไฟล์ Excel และโฟลเดอร์ไฟล์เสียง
 # **สำคัญ:** แก้ Path ให้เป็นที่อยู่ไฟล์ในเครื่องของคุณ
 EXCEL_FILE_PATH = r"C:\Python\fill_capricorn\zodiac_compatibility.xlsx"
-AUDIO_BASE_PATH = r"C:\Users\thinkclusive_A01\Downloads\ราศีคู่ราศี\Match_Zodiac"
+AUDIO_BASE_PATH = r"C:\Users\*******\Downloads\ราศีคู่ราศี\Match_Zodiac"
 
 # -----------------------------------------------------------------
 
